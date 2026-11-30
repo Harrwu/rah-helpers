@@ -1,0 +1,4 @@
+Name: rah
+Description: rah libraries (net + json)
+Version: @PROJECT_VERSION@
+Requires: rah-net rah-json

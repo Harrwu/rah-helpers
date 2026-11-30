@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/harr-harr/Projects/include/rah/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

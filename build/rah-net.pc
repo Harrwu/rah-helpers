@@ -1,0 +1,11 @@
+prefix=/home/harr-harr/.local
+libdir=${prefix}/lib
+includedir=${prefix}/include
+
+Name: rah-net
+Description: rah net library
+Version: 1.0.0
+Requires.private: openssl
+Libs: -L${libdir} -lrah_net
+Libs.private: -lssl -lcrypto
+Cflags: -I${includedir} -I${includedir}/rah/net
