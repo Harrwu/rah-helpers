@@ -1,2 +1,0 @@
-/usr/bin/ar qc librah_json.a CMakeFiles/rah_json.dir/src/json.cpp.o
-/usr/bin/ranlib librah_json.a

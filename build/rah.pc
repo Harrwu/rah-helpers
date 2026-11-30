@@ -1,4 +1,0 @@
-Name: rah
-Description: rah libraries (net + json)
-Version: 1.0.0
-Requires: rah-net rah-json
